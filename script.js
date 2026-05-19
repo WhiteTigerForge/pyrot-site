@@ -14,12 +14,11 @@ const translations = {
     navFeatures: "Features",
     navAbout: "About",
     navStatus: "MVP Status",
-    navDeploy: "GitHub Pages",
     eyebrow: "Local-first speech-to-text",
     heroTitle: "Voice to text. Local. Fast. Private.",
     heroText: "Pyrot is a Python desktop app for speech recognition without cloud dependency. It runs on your own machine, keeps your data under your control, and delivers fast text output for daily workflows.",
     heroPrimaryCta: "Explore features",
-    heroSecondaryCta: "Run locally",
+    heroSecondaryCta: "MVP status",
     photoLabel: "Photo:",
     featuresTitle: "What is already in place",
     feature1Title: "Speech recognition",
@@ -39,8 +38,6 @@ const translations = {
     statusItem4: "Visible listening indicator",
     statusItem5: "Clear UI feedback (idle / listening / processing)",
     statusItem6: "Transcription output in UI",
-    deployTitle: "GitHub Pages ready",
-    deployText: "This site is pure static content and ready for the standard GitHub Pages deploy-from-branch flow without extra build tooling.",
     footerText: "pyrot. Local-first by default."
   },
   uk: {
@@ -58,12 +55,11 @@ const translations = {
     navFeatures: "Можливості",
     navAbout: "Про застосунок",
     navStatus: "Статус MVP",
-    navDeploy: "GitHub Pages",
     eyebrow: "Local-first speech-to-text",
     heroTitle: "Голос у текст. Локально. Швидко. Приватно.",
     heroText: "Pyrot — це Python desktop-застосунок для розпізнавання мовлення без залежності від хмари. Він працює на вашому пристрої, зберігає контроль над даними та дає швидкий текстовий результат для щоденних сценаріїв.",
     heroPrimaryCta: "Подивитися можливості",
-    heroSecondaryCta: "Запустити локально",
+    heroSecondaryCta: "Статус MVP",
     photoLabel: "Фото:",
     featuresTitle: "Що вже реалізовано",
     feature1Title: "Розпізнавання мовлення",
@@ -83,8 +79,6 @@ const translations = {
     statusItem4: "Видимий індикатор прослуховування",
     statusItem5: "Чіткий UI feedback (idle / listening / processing)",
     statusItem6: "Вивід транскрипції в UI",
-    deployTitle: "Готово для GitHub Pages",
-    deployText: "Сайт повністю статичний і готовий до стандартного потоку GitHub Pages deploy-from-branch без додаткових білд-інструментів.",
     footerText: "pyrot. Local-first за замовчуванням."
   },
   hu: {
@@ -102,12 +96,11 @@ const translations = {
     navFeatures: "Funkciók",
     navAbout: "Az alkalmazásról",
     navStatus: "MVP állapot",
-    navDeploy: "GitHub Pages",
     eyebrow: "Local-first speech-to-text",
     heroTitle: "Hangból szöveg. Helyben. Gyorsan. Privát módon.",
     heroText: "A Pyrot egy Python asztali alkalmazás beszédfelismeréshez, felhőfüggőség nélkül. A saját gépeden fut, nálad marad az adatkontroll, és gyors szövegkimenetet ad a napi munkafolyamatokhoz.",
     heroPrimaryCta: "Funkciók megtekintése",
-    heroSecondaryCta: "Helyi futtatás",
+    heroSecondaryCta: "MVP állapot",
     photoLabel: "Fotó:",
     featuresTitle: "Ami már elkészült",
     feature1Title: "Beszédfelismerés",
@@ -127,8 +120,6 @@ const translations = {
     statusItem4: "Látható figyelési jelző",
     statusItem5: "Egyértelmű UI visszajelzés (idle / listening / processing)",
     statusItem6: "Transzkripció megjelenítése a felületen",
-    deployTitle: "GitHub Pages kész",
-    deployText: "Az oldal teljesen statikus, és készen áll a GitHub Pages szabványos deploy-from-branch folyamatára extra build eszközök nélkül.",
     footerText: "pyrot. Local-first alapértelmezetten."
   }
 };
