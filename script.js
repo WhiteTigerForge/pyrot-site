@@ -140,14 +140,6 @@ function resolveInitialLanguage() {
   if (stored && supportedLanguages.includes(stored)) {
     return stored;
   }
-
-  const browserLang = (navigator.language || "en").toLowerCase();
-  if (browserLang.startsWith("uk")) {
-    return "uk";
-  }
-  if (browserLang.startsWith("hu")) {
-    return "hu";
-  }
   return "en";
 }
 
