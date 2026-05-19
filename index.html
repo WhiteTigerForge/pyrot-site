@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pyrot | Local-first speech-to-text</title>
+  <meta id="meta-description" name="description" content="Pyrot is a local-first Python desktop speech-to-text app: fast, private, and cloud-free.">
+  <meta name="theme-color" content="#0f2a20">
+
+  <meta property="og:type" content="website">
+  <meta id="og-title" property="og:title" content="Pyrot — Local-first speech-to-text">
+  <meta id="og-description" property="og:description" content="A compact and reliable desktop app for local voice input.">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Parrot.red.macaw.1.arp.750pix.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta id="twitter-title" name="twitter:title" content="Pyrot — Local-first speech-to-text">
+  <meta id="twitter-description" name="twitter:description" content="Fast local speech-to-text without sending your voice to the cloud.">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Pyrot",
+    "applicationCategory": "DesktopApplication",
+    "operatingSystem": "Windows, macOS, Linux",
+    "description": "Local-first speech-to-text desktop application written in Python.",
+    "license": "https://www.apache.org/licenses/LICENSE-2.0"
+  }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Pyrot Home">
+        <img src="assets/pyrot-logo.png" alt="Pyrot logo" width="36" height="36">
+        <span>pyrot</span>
+      </a>
+
+      <div class="header-actions">
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="#features" data-i18n="navFeatures">Features</a>
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#status" data-i18n="navStatus">MVP Status</a>
+          <a href="#deploy" data-i18n="navDeploy">GitHub Pages</a>
+        </nav>
+
+        <div id="lang-switch" class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="false">UK</button>
+          <button type="button" class="lang-btn" data-lang="hu" aria-pressed="false">HU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section id="top" class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="eyebrow">Local-first speech-to-text</p>
+        <h1 data-i18n="heroTitle">Voice to text. Local. Fast. Private.</h1>
+        <p data-i18n="heroText">
+          Pyrot is a Python desktop app for speech recognition without cloud dependency. It runs on your own machine, keeps your data under your control, and delivers fast text output for daily workflows.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#features" data-i18n="heroPrimaryCta">Explore features</a>
+          <a class="btn btn-muted" href="#deploy" data-i18n="heroSecondaryCta">Run locally</a>
+        </div>
+      </div>
+
+      <figure id="hero-figure" class="hero-media reveal" aria-label="Parrot photo">
+        <img
+          id="hero-image"
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Parrot.red.macaw.1.arp.750pix.jpg"
+          alt="Colorful macaw parrot close-up"
+          width="750"
+          height="497"
+          decoding="async"
+          fetchpriority="high"
+        >
+        <figcaption>
+          <span data-i18n="photoLabel">Photo:</span>
+          <a href="https://commons.wikimedia.org/wiki/File:Parrot.red.macaw.1.arp.750pix.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="features" class="section container">
+      <h2 class="reveal" data-i18n="featuresTitle">What is already in place</h2>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <h3 data-i18n="feature1Title">Speech recognition</h3>
+          <p data-i18n="feature1Text">Core speech-to-text already works in the desktop flow without mandatory internet usage.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="feature2Title">EN + DE support</h3>
+          <p data-i18n="feature2Text">The MVP already includes stable English and German language support.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="feature3Title">Push-to-talk</h3>
+          <p data-i18n="feature3Text">Fast hotkey activation designed for low-friction everyday use.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2 class="reveal" data-i18n="aboutTitle">Why Pyrot</h2>
+      <p class="reveal" data-i18n="aboutText">Pyrot is built as a free alternative to cloud speech tools, focused on privacy by design, simple UX, and reliable behavior for small daily tasks.</p>
+    </section>
+
+    <section id="status" class="section container">
+      <h2 class="reveal" data-i18n="statusTitle">MVP status</h2>
+      <ul class="status-list reveal">
+        <li><span class="done" data-i18n="statusDone">Done</span> <span data-i18n="statusItem1">Speech-to-text core</span></li>
+        <li><span class="done" data-i18n="statusDone">Done</span> <span data-i18n="statusItem2">Microphone selection</span></li>
+        <li><span class="done" data-i18n="statusDone">Done</span> <span data-i18n="statusItem3">Basic logging</span></li>
+        <li><span class="todo" data-i18n="statusNext">Next</span> <span data-i18n="statusItem4">Visible listening indicator</span></li>
+        <li><span class="todo" data-i18n="statusNext">Next</span> <span data-i18n="statusItem5">Clear UI feedback (idle / listening / processing)</span></li>
+        <li><span class="todo" data-i18n="statusNext">Next</span> <span data-i18n="statusItem6">Transcription output in UI</span></li>
+      </ul>
+    </section>
+
+    <section id="deploy" class="section container">
+      <h2 class="reveal" data-i18n="deployTitle">GitHub Pages ready</h2>
+      <p class="reveal" data-i18n="deployText">This site is pure static content and ready for the standard GitHub Pages deploy-from-branch flow without extra build tooling.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> <span data-i18n="footerText">pyrot. Local-first by default.</span></p>
+    </div>
+  </footer>
+</body>
+</html>
