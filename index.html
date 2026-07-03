@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pyrot | Local-first speech-to-text</title>
-  <meta id="meta-description" name="description" content="Pyrot is a local-first Python desktop speech-to-text app: fast, private, and cloud-free.">
-  <meta name="theme-color" content="#0f2a20">
+  <title>Pyrot | Private speech-to-text on your desktop</title>
+  <meta id="meta-description" name="description" content="Pyrot is a local-first Python desktop speech-to-text app: fast, private, offline, and cloud-free.">
+  <meta name="theme-color" content="#eef8ff">
 
   <meta property="og:type" content="website">
-  <meta id="og-title" property="og:title" content="Pyrot — Local-first speech-to-text">
-  <meta id="og-description" property="og:description" content="A compact and reliable desktop app for local voice input.">
-  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Parrot.red.macaw.1.arp.750pix.jpg">
+  <meta id="og-title" property="og:title" content="Pyrot — Private speech-to-text on your desktop">
+  <meta id="og-description" property="og:description" content="A local-first desktop app for private, offline transcription.">
+  <meta property="og:image" content="assets/pyrot-logo.png">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta id="twitter-title" name="twitter:title" content="Pyrot — Local-first speech-to-text">
+  <meta id="twitter-title" name="twitter:title" content="Pyrot — Private speech-to-text on your desktop">
   <meta id="twitter-description" name="twitter:description" content="Fast local speech-to-text without sending your voice to the cloud.">
 
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -39,99 +39,286 @@
   <a class="skip-link" href="#content" data-i18n="skipToContent">Skip to content</a>
 
   <header class="site-header">
-    <div class="container nav-wrap">
+    <div class="shell nav-shell">
       <a class="brand" href="#top" aria-label="Pyrot Home">
-        <img src="assets/pyrot-logo.png" alt="Pyrot logo" width="36" height="36">
-        <span>pyrot</span>
+        <img class="brand-mark" src="assets/pyrot-mascot.png" alt="Pyrot mascot" width="78" height="72">
+        <span>PYROT</span>
       </a>
 
-      <div class="header-actions">
+      <div class="nav-center">
         <nav id="main-nav" aria-label="Main navigation">
           <a href="#features" data-i18n="navFeatures">Features</a>
-          <a href="#about" data-i18n="navAbout">About</a>
-          <a href="#status" data-i18n="navStatus">MVP Status</a>
+          <a href="#why-local" data-i18n="navWhyLocal">Why Local</a>
+          <a href="#docs" data-i18n="navDocs">Docs</a>
+          <a href="#community" data-i18n="navCommunity">Community</a>
+          <a href="#changelog" data-i18n="navChangelog">Changelog</a>
         </nav>
+      </div>
 
+      <div class="header-actions">
         <div id="lang-switch" class="lang-switch" role="group" aria-label="Language selector">
           <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang="uk" aria-pressed="false">UK</button>
           <button type="button" class="lang-btn" data-lang="hu" aria-pressed="false">HU</button>
         </div>
+        <a class="stars-pill" href="#github" aria-label="View Pyrot stars on GitHub">
+          <span aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="m12 3.6 2.5 5.1 5.6.8-4.1 4 1 5.6-5-2.7-5 2.7 1-5.6-4.1-4 5.6-.8L12 3.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <span>2.1k</span>
+        </a>
+        <a class="btn btn-primary header-download" href="#download">
+          <span data-i18n="navDownload">Download Pyrot</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
       </div>
     </div>
   </header>
 
   <main id="content">
-    <section id="top" class="hero container">
+    <section id="top" class="hero shell">
       <div class="hero-copy reveal">
-        <p class="eyebrow" data-i18n="eyebrow">Local-first speech-to-text</p>
-        <h1 data-i18n="heroTitle">Voice to text. Local. Fast. Private.</h1>
-        <p data-i18n="heroText">
-          Pyrot is a Python desktop app for speech recognition without cloud dependency. It runs on your own machine, keeps your data under your control, and delivers fast text output for daily workflows.
+        <p class="eyebrow">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 21s7-3.5 7-10V5l-7-3-7 3v6c0 6.5 7 10 7 10Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m9 12 2 2 4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="eyebrow">Local-first. Private. Powerful.</span>
         </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#features" data-i18n="heroPrimaryCta">Explore features</a>
-          <a class="btn btn-muted" href="#status" data-i18n="heroSecondaryCta">MVP status</a>
+        <h1>
+          <span data-i18n="heroTitleLine1">Private speech-to-text,</span>
+          <span>
+            <span data-i18n="heroTitleLine2">right on your</span>
+            <span class="gradient-text" data-i18n="heroTitleAccent">desktop</span>
+          </span>
+        </h1>
+        <p class="hero-text" data-i18n="heroText">Pyrot is a local-first speech-to-text desktop application written in Python. Your audio stays on your device-always. Fast, private, and works offline.</p>
+
+        <div class="hero-actions" id="download">
+          <a class="btn btn-primary btn-large" href="#download-link">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><path d="M12 4v11m0 0 5-5m-5 5-5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>
+              <strong data-i18n="downloadApp">Download App</strong>
+              <small data-i18n="downloadPlatforms">macOS, Windows, Linux</small>
+            </span>
+          </a>
+          <a class="btn btn-secondary btn-large" id="github" href="#github-link">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.3.8-.6v-2.1c-3.4.7-4.1-1.5-4.1-1.5-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.6-1.4-5.6-6.1 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.2a11.7 11.7 0 0 1 6.2 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 3 .1 3.3.8.9 1.2 2 1.2 3.3 0 4.8-2.9 5.8-5.6 6.1.4.4.8 1.1.8 2.2V22c0 .3.2.7.8.6A11.2 11.2 0 0 0 12 .8Z" fill="currentColor"/></svg>
+            <span>
+              <strong data-i18n="viewGithub">View on GitHub</strong>
+              <small data-i18n="starGithub">Star us on GitHub</small>
+            </span>
+          </a>
+        </div>
+
+        <ul class="trust-list" aria-label="Pyrot highlights">
+          <li><span></span><span data-i18n="trustLocal">Runs locally</span></li>
+          <li><span></span><span data-i18n="trustPrivate">Private by design</span></li>
+          <li><span></span><span data-i18n="trustOffline">Offline ready</span></li>
+          <li><span></span><span data-i18n="trustOpen">Open source</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Pyrot desktop app preview">
+        <div class="app-window">
+          <div class="window-top">
+            <div class="app-title">
+              <img src="assets/pyrot-mascot.png" alt="" width="34" height="32">
+              <strong>Pyrot</strong>
+            </div>
+            <div class="model-status">
+              <span></span>
+              <span data-i18n="mockStatus">Local model active</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="app-body">
+            <aside class="app-sidebar">
+              <a class="side-item is-active" href="#top">
+                <svg viewBox="0 0 24 24" width="23" height="23"><path d="M4 12v4m4-9v12m4-15v16m4-11v6m4-10v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span data-i18n="mockTranscribe">Transcribe</span>
+              </a>
+              <a class="side-item" href="#changelog">
+                <svg viewBox="0 0 24 24" width="23" height="23"><path d="M12 8v5l3 2M21 12a9 9 0 1 1-9-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span data-i18n="mockHistory">History</span>
+              </a>
+              <a class="side-item" href="#features">
+                <svg viewBox="0 0 24 24" width="23" height="23"><path d="m12 2 8 4.5v9L12 20l-8-4.5v-9L12 2Zm0 0v9m8-4.5-8 4.5m-8-4.5 8 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                <span data-i18n="mockModels">Models</span>
+              </a>
+              <a class="side-item" href="#docs">
+                <svg viewBox="0 0 24 24" width="23" height="23"><path d="M12 15.5A3.5 3.5 0 1 0 12 8a3.5 3.5 0 0 0 0 7.5Zm7.4-3.5a7.5 7.5 0 0 0-.1-1.2l2-1.5-2-3.5-2.4 1a8 8 0 0 0-2-1.2L14.5 3h-5l-.4 2.6a8 8 0 0 0-2 1.2l-2.4-1-2 3.5 2 1.5A7.5 7.5 0 0 0 4.6 12c0 .4 0 .8.1 1.2l-2 1.5 2 3.5 2.4-1a8 8 0 0 0 2 1.2l.4 2.6h5l.4-2.6a8 8 0 0 0 2-1.2l2.4 1 2-3.5-2-1.5c.1-.4.1-.8.1-1.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                <span data-i18n="mockSettings">Settings</span>
+              </a>
+              <div class="privacy-note">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s7-3.5 7-10V5l-7-3-7 3v6c0 6.5 7 10 7 10Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m9.5 12 1.6 1.6 3.4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span data-i18n="mockPrivacy">All processing happens on your device. Nothing leaves your machine.</span>
+              </div>
+            </aside>
+
+            <section class="transcription-panel" aria-label="Transcription preview">
+              <div class="panel-head">
+                <div>
+                  <strong data-i18n="mockTitle">New Transcription</strong>
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="m4 16-.7 4 4-.7L18.6 8 15.3 4.7 4 16Zm13-13 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span>00:01:24</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M5 12h.01M12 12h.01M19 12h.01" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+              </div>
+
+              <div class="wave-card">
+                <div class="waveform" aria-hidden="true">
+                  <span style="--h:28%"></span><span style="--h:58%"></span><span style="--h:43%"></span><span style="--h:74%"></span><span style="--h:38%"></span><span style="--h:66%"></span><span style="--h:35%"></span><span style="--h:54%"></span><span style="--h:82%"></span><span style="--h:46%"></span><span style="--h:29%"></span><span style="--h:68%"></span><span style="--h:42%"></span><span style="--h:57%"></span><span style="--h:36%"></span><span style="--h:70%"></span><span style="--h:51%"></span><span style="--h:31%"></span><span style="--h:75%"></span><span style="--h:44%"></span><span style="--h:63%"></span><span style="--h:37%"></span><span style="--h:61%"></span><span style="--h:86%"></span><span style="--h:46%"></span><span style="--h:72%"></span><span style="--h:38%"></span><span style="--h:66%"></span><span style="--h:35%"></span><span style="--h:78%"></span><span style="--h:54%"></span><span style="--h:83%"></span><span style="--h:49%"></span><span style="--h:72%"></span>
+                </div>
+                <div class="level-meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+
+              <div class="select-row">
+                <button type="button"><span data-i18n="mockEnglish">English</span><svg viewBox="0 0 24 24" width="14" height="14"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+                <button type="button"><span data-i18n="mockMedium">Medium model</span><svg viewBox="0 0 24 24" width="14" height="14"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+                <span class="offline-chip">
+                  <svg viewBox="0 0 24 24" width="15" height="15"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  <span data-i18n="mockOffline">Offline</span>
+                </span>
+              </div>
+
+              <div class="text-output">
+                <p data-i18n="mockTranscript">Pyrot is a local-first speech-to-text application written in Python. It runs entirely on your device, so your audio never leaves your computer. Enjoy fast, private, and offline transcription.</p>
+                <span class="cursor"></span>
+              </div>
+
+              <div class="record-row">
+                <span>00:01:24</span>
+                <button type="button" class="record-button" aria-label="Stop recording"><span></span></button>
+                <button type="button" class="pause-button">
+                  <svg viewBox="0 0 24 24" width="15" height="15"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                  <span data-i18n="mockPause">Pause</span>
+                </button>
+              </div>
+
+              <div class="telemetry">
+                <span data-i18n="mockModel">Model: faster-whisper (base)</span>
+                <span data-i18n="mockLanguage">Language: en</span>
+                <span>CPU: 18%</span>
+                <span>RAM: 2.1 GB</span>
+              </div>
+            </section>
+          </div>
         </div>
       </div>
-
-      <figure id="hero-figure" class="hero-media reveal" aria-label="Parrot photo">
-        <img
-          id="hero-image"
-          src="https://commons.wikimedia.org/wiki/Special:FilePath/Parrot.red.macaw.1.arp.750pix.jpg"
-          alt="Colorful macaw parrot close-up"
-          width="750"
-          height="497"
-          decoding="async"
-          fetchpriority="high"
-        >
-        <figcaption>
-          <span data-i18n="photoLabel">Photo:</span>
-          <a href="https://commons.wikimedia.org/wiki/File:Parrot.red.macaw.1.arp.750pix.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
-        </figcaption>
-      </figure>
     </section>
 
-    <section id="features" class="section container">
-      <h2 class="reveal" data-i18n="featuresTitle">What is already in place</h2>
-      <div class="grid grid-3">
-        <article class="card reveal">
-          <h3 data-i18n="feature1Title">Speech recognition</h3>
-          <p data-i18n="feature1Text">Core speech-to-text already works in the desktop flow without mandatory internet usage.</p>
-        </article>
-        <article class="card reveal">
-          <h3 data-i18n="feature2Title">EN + DE support</h3>
-          <p data-i18n="feature2Text">The MVP already includes stable English and German language support.</p>
-        </article>
-        <article class="card reveal">
-          <h3 data-i18n="feature3Title">Push-to-talk</h3>
-          <p data-i18n="feature3Text">Fast hotkey activation designed for low-friction everyday use.</p>
-        </article>
+    <section id="features" class="section features-section">
+      <div class="shell">
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon icon-green"><svg viewBox="0 0 24 24"><path d="M9 2h6v3h3v3h3v6h-3v3h-3v3H9v-3H6v-3H3V8h3V5h3V2Zm1 7v6h4a3 3 0 0 0 0-6h-4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+            <h2 data-i18n="featureLocalTitle">Local Processing</h2>
+            <p data-i18n="featureLocalText">Everything runs on your machine. No data leaves your device.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon icon-purple"><svg viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2m-11 0h12v10H6V10Zm6 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h2 data-i18n="featurePrivateTitle">Private</h2>
+            <p data-i18n="featurePrivateText">Your audio and transcripts stay private. We don't collect anything.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon icon-blue"><svg viewBox="0 0 24 24"><path d="M5 5h14v10H5V5Zm-2 14h18M8 15l-2 4m10-4 2 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h2 data-i18n="featureDesktopTitle">Desktop App</h2>
+            <p data-i18n="featureDesktopText">Built for macOS, Windows, and Linux. Native look and feel.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon icon-python"><svg viewBox="0 0 24 24"><path d="M8 12H6a4 4 0 0 1 0-8h6v6H8v2Zm8 0h2a4 4 0 0 1 0 8h-6v-6h4v-2ZM9 7h.01M15 17h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h2 data-i18n="featurePythonTitle">Python</h2>
+            <p data-i18n="featurePythonText">Written in Python with a clean, extensible, and modern codebase.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon icon-yellow"><svg viewBox="0 0 24 24"><path d="m13 2-8 12h7l-1 8 8-12h-7l1-8Z" fill="currentColor"/></svg></span>
+            <h2 data-i18n="featureFastTitle">Fast Transcription</h2>
+            <p data-i18n="featureFastText">Optimized models and local inference for blazing-fast results.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon icon-cyan"><svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19h.01" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+            <h2 data-i18n="featureOfflineTitle">Offline</h2>
+            <p data-i18n="featureOfflineText">No internet? No problem. Pyrot works completely offline.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="about" class="section container">
-      <h2 class="reveal" data-i18n="aboutTitle">Why Pyrot</h2>
-      <p class="reveal" data-i18n="aboutText">Pyrot is built as a free alternative to cloud speech tools, focused on privacy by design, simple UX, and reliable behavior for small daily tasks.</p>
+    <section id="why-local" class="section content-band">
+      <div class="shell split-section">
+        <div class="section-copy reveal">
+          <p class="section-kicker" data-i18n="whyKicker">Why Local</p>
+          <h2 data-i18n="whyTitle">Transcribe sensitive work without sending audio away.</h2>
+          <p data-i18n="whyText">Pyrot keeps the recognition pipeline on your computer, so meetings, notes, drafts, and experiments stay under your control.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card reveal"><h3 data-i18n="whyCard1Title">Private by default</h3><p data-i18n="whyCard1Text">Local inference means the safest network request is the one you never make.</p></article>
+          <article class="info-card reveal"><h3 data-i18n="whyCard2Title">Ready anywhere</h3><p data-i18n="whyCard2Text">Use speech-to-text on a train, at a desk, or inside restricted networks.</p></article>
+          <article class="info-card reveal"><h3 data-i18n="whyCard3Title">Predictable cost</h3><p data-i18n="whyCard3Text">No metered API bill for every sentence, test recording, or daily note.</p></article>
+        </div>
+      </div>
     </section>
 
-    <section id="status" class="section container">
-      <h2 class="reveal" data-i18n="statusTitle">MVP status</h2>
-      <ul class="status-list reveal">
-        <li><span class="done" data-i18n="statusDone">Done</span> <span data-i18n="statusItem1">Speech-to-text core</span></li>
-        <li><span class="done" data-i18n="statusDone">Done</span> <span data-i18n="statusItem2">Microphone selection</span></li>
-        <li><span class="done" data-i18n="statusDone">Done</span> <span data-i18n="statusItem3">Basic logging</span></li>
-        <li><span class="todo" data-i18n="statusNext">Next</span> <span data-i18n="statusItem4">Visible listening indicator</span></li>
-        <li><span class="todo" data-i18n="statusNext">Next</span> <span data-i18n="statusItem5">Clear UI feedback (idle / listening / processing)</span></li>
-        <li><span class="todo" data-i18n="statusNext">Next</span> <span data-i18n="statusItem6">Transcription output in UI</span></li>
-      </ul>
+    <section id="docs" class="section">
+      <div class="shell section-stack">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="docsKicker">Docs</p>
+          <h2 data-i18n="docsTitle">Everything needed to get Pyrot running.</h2>
+        </div>
+        <div class="doc-grid">
+          <a class="doc-card reveal" href="#docs-install"><span>01</span><h3 data-i18n="docsInstallTitle">Install</h3><p data-i18n="docsInstallText">Download the desktop build and set up local models.</p></a>
+          <a class="doc-card reveal" href="#docs-usage"><span>02</span><h3 data-i18n="docsUsageTitle">Use</h3><p data-i18n="docsUsageText">Start a transcription, choose a microphone, and export text.</p></a>
+          <a class="doc-card reveal" href="#docs-models"><span>03</span><h3 data-i18n="docsModelsTitle">Models</h3><p data-i18n="docsModelsText">Pick the right balance of speed, accuracy, and memory.</p></a>
+        </div>
+      </div>
     </section>
 
+    <section id="community" class="section content-band">
+      <div class="shell split-section">
+        <div class="section-copy reveal">
+          <p class="section-kicker" data-i18n="communityKicker">Community</p>
+          <h2 data-i18n="communityTitle">Open source, practical, and easy to inspect.</h2>
+          <p data-i18n="communityText">Follow development, suggest workflows, and help shape a local-first transcription tool that stays approachable.</p>
+        </div>
+        <div class="community-actions reveal">
+          <a class="community-link" href="#github-link"><strong data-i18n="communityGithubTitle">GitHub</strong><span data-i18n="communityGithubText">Star the project and inspect the code.</span></a>
+          <a class="community-link" href="#discussion-link"><strong data-i18n="communityDiscussTitle">Discussions</strong><span data-i18n="communityDiscussText">Share workflows and product ideas.</span></a>
+          <a class="community-link" href="#contribute-link"><strong data-i18n="communityContributeTitle">Contribute</strong><span data-i18n="communityContributeText">Improve docs, packaging, or model setup.</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog" class="section">
+      <div class="shell section-stack">
+        <div class="section-heading reveal">
+          <p class="section-kicker" data-i18n="changelogKicker">Changelog</p>
+          <h2 data-i18n="changelogTitle">A clear path toward the first public release.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span data-i18n="change1Date">Next</span>
+            <div><h3 data-i18n="change1Title">Public download placeholders</h3><p data-i18n="change1Text">Release links will be connected once packaged builds are ready.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span data-i18n="change2Date">MVP</span>
+            <div><h3 data-i18n="change2Title">Local transcription workflow</h3><p data-i18n="change2Text">Core desktop flow for private speech-to-text with offline-first behavior.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span data-i18n="change3Date">Design</span>
+            <div><h3 data-i18n="change3Title">Landing page refresh</h3><p data-i18n="change3Text">A new responsive site that matches the Pyrot product direction.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-wrap">
-      <p>© <span id="year"></span> <span data-i18n="footerText">pyrot. Local-first by default.</span></p>
+    <div class="shell footer-wrap">
+      <a class="footer-brand" href="#top">
+        <img src="assets/pyrot-mascot.png" alt="" width="36" height="34">
+        <span>PYROT</span>
+      </a>
+      <p>© <span id="year"></span> <span data-i18n="footerText">Pyrot. Local-first by default.</span></p>
     </div>
   </footer>
 </body>
