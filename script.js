@@ -9,6 +9,8 @@ const translations = {
     skipToContent: "Skip to content",
     navAria: "Main navigation",
     langSwitchAria: "Language selector",
+    themeToDark: "Switch to dark theme",
+    themeToLight: "Switch to light theme",
     navFeatures: "Features",
     navWhyLocal: "Why Local",
     navDocs: "Docs",
@@ -103,6 +105,8 @@ const translations = {
     skipToContent: "Перейти до контенту",
     navAria: "Головна навігація",
     langSwitchAria: "Вибір мови",
+    themeToDark: "Увімкнути темну тему",
+    themeToLight: "Увімкнути світлу тему",
     navFeatures: "Можливості",
     navWhyLocal: "Чому локально",
     navDocs: "Документи",
@@ -197,6 +201,8 @@ const translations = {
     skipToContent: "Ugrás a tartalomhoz",
     navAria: "Fő navigáció",
     langSwitchAria: "Nyelvválasztó",
+    themeToDark: "Váltás sötét témára",
+    themeToLight: "Váltás világos témára",
     navFeatures: "Funkciók",
     navWhyLocal: "Miért helyi",
     navDocs: "Dokumentáció",
@@ -284,6 +290,16 @@ const translations = {
 };
 
 const supportedLanguages = ["en", "uk", "hu"];
+const supportedThemes = ["light", "dark"];
+let currentTheme = "light";
+
+function resolveInitialTheme() {
+  const stored = localStorage.getItem("pyrot_theme");
+  if (stored && supportedThemes.includes(stored)) {
+    return stored;
+  }
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
 
 function resolveInitialLanguage() {
   const stored = localStorage.getItem("pyrot_lang");
@@ -298,6 +314,27 @@ function setMetaContent(id, value) {
   if (node) {
     node.setAttribute("content", value);
   }
+}
+
+function updateThemeToggle(locale) {
+  const themeToggle = document.getElementById("theme-toggle");
+  if (!themeToggle) {
+    return;
+  }
+
+  const isDark = currentTheme === "dark";
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", translations[locale].themeToLight && isDark
+    ? translations[locale].themeToLight
+    : translations[locale].themeToDark);
+}
+
+function applyTheme(theme) {
+  currentTheme = supportedThemes.includes(theme) ? theme : "light";
+  document.documentElement.dataset.theme = currentTheme;
+  setMetaContent("theme-color", currentTheme === "dark" ? "#0b1324" : "#eef8ff");
+  localStorage.setItem("pyrot_theme", currentTheme);
+  updateThemeToggle(document.documentElement.lang || "en");
 }
 
 function applyLanguage(lang) {
@@ -322,6 +359,8 @@ function applyLanguage(lang) {
   if (langSwitch) {
     langSwitch.setAttribute("aria-label", dict.langSwitchAria);
   }
+
+  updateThemeToggle(locale);
 
   const i18nNodes = document.querySelectorAll("[data-i18n]");
   for (const node of i18nNodes) {
@@ -353,6 +392,14 @@ for (const button of document.querySelectorAll(".lang-btn[data-lang]")) {
   });
 }
 
+const themeToggle = document.getElementById("theme-toggle");
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    applyTheme(currentTheme === "dark" ? "light" : "dark");
+  });
+}
+
+applyTheme(resolveInitialTheme());
 applyLanguage(resolveInitialLanguage());
 
 const revealItems = document.querySelectorAll(".reveal");
