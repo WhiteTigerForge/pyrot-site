@@ -561,7 +561,6 @@ h1 > span {
   gap: 12px;
   padding: 0 12px;
   color: #1d2b47;
-  text-decoration: none;
   border-radius: 9px;
   font-size: 0.82rem;
   font-weight: 500;
@@ -694,7 +693,7 @@ h1 > span {
 }
 
 .select-row button {
-  cursor: pointer;
+  cursor: default;
 }
 
 .offline-chip {
@@ -756,7 +755,7 @@ h1 > span {
   border-radius: 999px;
   background: #f6f9ff;
   box-shadow: 0 14px 28px rgba(46, 80, 126, 0.16);
-  cursor: pointer;
+  cursor: default;
 }
 
 .record-button span {
@@ -777,7 +776,7 @@ h1 > span {
   border: 1px solid rgba(139, 163, 193, 0.23);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.9);
-  cursor: pointer;
+  cursor: default;
 }
 
 .telemetry {
@@ -788,6 +787,11 @@ h1 > span {
   gap: 10px;
   color: #7a8496;
   font-size: 0.68rem;
+}
+
+.app-window,
+.app-window * {
+  cursor: default;
 }
 
 .section {
